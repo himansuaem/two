@@ -30,6 +30,32 @@
   height: 100%;
 }
 
+/* Cutom css by Himansu */
+
+.hero > div > div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* Change to flex-start if you want left-aligned */
+  align-items: center;
+  gap: 16px;
+  text-align: center; /* Change to left if you want left-aligned */
+}
+
+/* Force the heading and body text to take the full top row */
+.hero h1,
+.hero h2,
+.hero p:not(.button-container) {
+  flex-basis: 100%;
+  margin-bottom: 8px;
+}
+
+/* Keep the two buttons side-by-side on the row below */
+.hero p.button-container {
+  margin: 0;
+}
+
+/* End of custom css by Himansu */
+
 @media (width >= 900px) {
   .hero {
     padding: 40px 32px;
