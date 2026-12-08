@@ -40,7 +40,6 @@
 
 /* Cutom css by Himansu */
 
-
 .hero-container .hero-wrapper {
   max-width: unset;
   padding: 0;
@@ -48,14 +47,13 @@
 
 .hero {
   position: relative;
-  padding: 40px 24px;
-  min-height: 350px;
+  padding: 48px 24px;
+  min-height: 320px;
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
-/* Inner content container holding heading and buttons */
 .hero > div > div {
   max-width: 1200px;
   margin: 0 auto;
@@ -63,30 +61,76 @@
   flex-wrap: wrap;
   justify-content: center;
   align-items: center;
-  gap: 16px;
+  gap: 12px;
   text-align: center;
 }
 
-/* Keep heading and subtitle on their own full-width rows above buttons */
-.hero h1,
-.hero h2,
-.hero h3,
-.hero p:not(.button-container) {
-  flex: 0 0 100%;
-  width: 100%;
-  margin: 0 0 12px;
-  color: var(--background-color);
-}
+/* Keep heading on its own full row above the two buttons */
 
-/* Force the two button containers to sit side-by-side */
+.hero p:not(.button-container) {
+  flex: 0 0 10%;
+  width: 100%;
+  margin: 0 0 20px;
+}
+.hero h1, .hero h2 {
+  flex: 0 0 100%;  
+}
+/* Force buttons to sit side-by-side */
 .hero p.button-container {
   flex: 0 0 auto;
   width: auto;
   margin: 0;
 }
 
-.hero p.button-container a.button {
+/* Shared pill button layout & icon alignment */
+.hero a.button:any-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 24px;
+  border-radius: 9999px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
   margin: 0;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.hero a.button .icon {
+  width: 18px;
+  height: 18px;
+  display: inline-flex;
+  align-items: center;
+}
+
+/* Left Button: White background with light gray border (Bold link) */
+.hero a.button.secondary:any-link {
+  background-color: #ffffff;
+  color: #191b26;
+  border: 1px solid #d1d5db;
+}
+
+.hero a.button.secondary:hover {
+  background-color: #f7f7f7;
+  border-color: #9ca3af;
+}
+
+/* Right Button: Solid Pixabay Green (Plain link) */
+.hero a.button:not(.secondary):any-link {
+  background-color: #00ab6b;
+  color: #ffffff;
+  border: 1px solid #00ab6b;
+}
+
+.hero a.button:not(.secondary):hover {
+  background-color: #00945d;
+  border-color: #00945d;
+}
+
+.hero a.button:not(.secondary) .icon img {
+  filter: brightness(0) invert(1);
 }
 
 /* Background image positioning */
@@ -103,5 +147,6 @@
   width: 100%;
   height: 100%;
 }
+
 
 /* End of custom css by Himansu */
